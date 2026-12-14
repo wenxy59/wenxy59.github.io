@@ -191,8 +191,22 @@
   <!-- PUBLICATIONS -->
   <section class="section" id="publications">
     <h2 class="section-title">Publications</h2>
-    <p class="section-intro"><span class="asterisk">*</span> indicates equal contribution.</p>
+    <p class="section-intro"><span class="asterisk">*</span> indicates equal contribution; <span class="asterisk">&dagger;</span> indicates corresponding author.</p>
     <div class="pub-list">
+
+      <article class="pub">
+        <h3 class="pub-title">DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma</h3>
+        <p class="pub-authors"><strong>Xiangyu Wen</strong>, Ruizhe Chen, Hengrui Gu, Haowen Xu, Xuchen Li, Yujing Bian, Kun Li, Xia Hu, Wenlong Zhang, Kaixiong Zhou&dagger;</p>
+        <p class="pub-venue">Preprint &middot; <a href="https://dogmabench.com/#blog" target="_blank" rel="noopener">blog</a> &middot; <a href="https://dogmabench.com/" target="_blank" rel="noopener">website</a> &middot; <a href="https://github.com/SeekBio/DogmaBench" target="_blank" rel="noopener">code</a> &middot; <a href="https://huggingface.co/datasets/SeekBio/DogmaBench" target="_blank" rel="noopener">huggingface</a></p>
+        <details class="pub-toggle"><summary>Abstract</summary><p>An open-source benchmark of 46 long-horizon research tasks built from published wet-lab experiments across DNA, RNA, protein, and cross-modal complexes, evaluated in isolated offline containers with held-out verifiers. Across 15 frontier agent configurations from eight organizations, the top system solves 67.4% of tasks while several strong coding models solve under 30%. Comparing binary task resolution with scientific completion shows that coding skill alone does not guarantee scientific validity: agents routinely build working pipelines yet miss key biophysical constraints, and context compaction further limits current scientific agents.</p></details>
+      </article>
+
+      <article class="pub">
+        <h3 class="pub-title">ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation</h3>
+        <p class="pub-authors"><strong>Xiangyu Wen</strong>, Xuchen Li, Ronald Hagan, Ning Wang&dagger;, Kaixiong Zhou&dagger;</p>
+        <p class="pub-venue">WSDM 2027 Demo Track &middot; Industry collaboration with KPMG LLP</p>
+        <details class="pub-toggle"><summary>Abstract</summary><p>An agentic system for auditable investigation of anomalous Medicare claims. ClaimPilot builds a heterogeneous claims graph, applies graph anomaly detectors (AHEAD and GAD-NR), and uses an LLM agent to coordinate detector attribution, statistical, temporal, and policy-pattern-mapping tools. Through multi-round natural-language conversations, domain experts can inspect supporting records, test alternative explanations, and obtain evidence-linked investigation reports.</p></details>
+      </article>
 
       <article class="pub">
         <h3 class="pub-title">Benchmarking Virtual Cell Models for In-the-Wild Perturbation Response</h3>
