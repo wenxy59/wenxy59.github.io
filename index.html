@@ -67,7 +67,9 @@
   <p class="bio">
     Hi! I am Xiangyu Wen温翔宇, a first-year Ph.D. student in Computer Engineering at
     <a href="https://ece.ncsu.edu/">North Carolina State University</a><img class="inline-logo" src="assets/img/NCSU.webp" alt="NC State">. My research focuses on <strong>reliable agents for science and decision-making</strong>, building
-    <strong>executable, automatically verifiable</strong> environments for agent evaluation and training, diagnosing failure modes of frontier models on <strong>long-horizon scientific tasks</strong>, and exploring <strong>post-training and self-improving learning</strong> from real-world feedback. Previously at
+    <strong>executable, automatically verifiable</strong> environments for agent evaluation and training, diagnosing failure modes of frontier models on <strong>long-horizon scientific tasks</strong>,
+    and exploring <strong>post-training and self-improving learning</strong> from real-world feedback. <br>
+    Previously at
     <a href="https://www.beamlab.ai/">Shanghai AI Lab</a><img class="inline-logo" src="assets/img/ailab2.webp" alt="Shanghai AI Lab">,
     <a href="https://www.tsinghua.edu.cn/en/">Tsinghua</a><img class="inline-logo" src="assets/img/thu.webp" alt="Tsinghua">,
     <a href="https://www.imperial.ac.uk/">IMPERIAL</a><img class="inline-logo" src="assets/img/ic.png" alt="Imperial College London">,
@@ -81,13 +83,14 @@
         <span class="research-card-icon" aria-hidden="true"></span>
       </summary>
       <p class="bio">
-        I am interested in evaluating AI agents beyond static question answering, especially in
-        <strong>executable, interactive, and long-horizon environments</strong>.
-        My work studies tool use, multi-step planning, state tracking, constraint satisfaction,
-        and artifact-level verification, with the goal of understanding when seemingly reasonable
-        local decisions lead to globally incorrect or infeasible outcomes.
-        For example, <a href="https://dogmabench.com/">DogmaBench</a> evaluates 15 frontier agent configurations
-        on 46 containerized, expert-curated research tasks built from primary wet-lab data across DNA, RNA, and proteins.
+        I treat evaluation not only as a measuring stick but as a <strong>source of training signal</strong>.
+        I build <strong>executable, automatically verifiable environments</strong> grounded in real scientific data
+        and expert workflows. Running frontier agents in these environments shows where long-horizon
+        reasoning breaks down, and I turn those failures into better tasks, rewards, and trajectories for post-training.
+        For example, <a href="https://dogmabench.com/">DogmaBench</a> evaluates 15 frontier agent configurations on
+        46 research tasks built from primary wet-lab data across DNA, RNA, and proteins. Ongoing work extends this to
+        synthetic biology, with expert co-designed tasks and RL environments. As one of the contributors in VCBench, I also
+        benchmark virtual cell models on in-the-wild perturbation response.
       </p>
     </details>
 
@@ -97,14 +100,13 @@
         <span class="research-card-icon" aria-hidden="true"></span>
       </summary>
       <p class="bio">
-        I build AI agents that can operate across complex scientific workflows involving heterogeneous
-        tools, interacting constraints, and iterative verification.
-        I am particularly interested in coding and biomedical settings, including
-        <strong>RNA, proteins, DNA, molecular design, single-cell biology, and healthcare</strong>,
-        where agent behavior can often be evaluated through executable tools and verifiable scientific artifacts.
-        Recent work includes a training-free runtime controller that helps design agents escape constraint traps
-        in multi-constraint protein, RNA, and small-molecule design, and ClaimPilot, an auditable LLM agent
-        system for healthcare claims anomaly investigation built with KPMG LLP.
+        I build agents that carry out complex scientific and professional workflows by orchestrating
+        <strong>heterogeneous tools under interacting constraints</strong>, and that improve from the feedback their own
+        actions produce. I focus on biomedical design and high-stakes decision-making, including RNA, proteins, DNA,
+        small molecules, single-cell biology, and healthcare--domains that present complex, challenging scenarios for existing LLM agents. Recent work includes a <strong>CATCH framework</strong> that helps
+        design agents escape constraint traps in multi-constraint biological design;
+        <a href="https://github.com/wenxy59/GALS-Fold">GALS-Fold</a>, a linear-scaling RNA inverse-folding model that serves as a design tool for such agents;
+        and ClaimPilot, an auditable LLM agent system for healthcare claims anomaly investigation, built with researchers from KPMG LLP.
       </p>
     </details>
   </div>
@@ -215,21 +217,21 @@
 
       <article class="pub">
         <h3 class="pub-title">Benchmarking Virtual Cell Models for In-the-Wild Perturbation Response</h3>
-        <p class="pub-authors">Xinjie Mao*, Songming Zhang*, Qianhong Wen*, <strong>Xiangyu Wen*</strong>, Kedu Jin, Hao Wu, Shuizhou Chen, Yuqiang Li, Lei Bai, Qi Liu, Ning Ding, Siqi Sun, Zhangyang Gao</p>
+        <p class="pub-authors">Xinjie Mao*, Songming Zhang*, Qianhong Wen*, <strong>Xiangyu Wen*</strong>, Kedu Jin, Hao Wu, Shuizhou Chen, Yuqiang Li, Lei Bai, Qi Liu, Ning Ding, Siqi Sun&dagger, Zhangyang Gao&dagger</p>
         <p class="pub-venue">Under revision at a Nature Portfolio journal &middot; <a href="https://arxiv.org/abs/2604.27646v1">paper</a> &middot; <a href="https://github.com/maoxinjie/VCBench/">code</a> &middot; <a href="https://maoxinjie.github.io/VCBench-demo/">page</a></p>
         <details class="pub-toggle"><summary>Abstract</summary><p>A standardized benchmarking framework for single-cell perturbation prediction, harmonizing datasets, model interfaces, and evaluation protocols. It covers three out-of-distribution scenarios &mdash; unseen cell contexts, unseen perturbations, and cross-dataset generalization &mdash; revealing that task design strongly influences model ranking and that cross-dataset generalization remains the key challenge.</p></details>
       </article>
 
       <article class="pub">
         <h3 class="pub-title">GALS-Fold: Geometry-Aware Long-Short RNA Inverse Folding with Linear Scaling</h3>
-        <p class="pub-authors"><strong>Xiangyu Wen</strong>, Yujing Bian, Hengrui Gu, Kaixiong Zhou</p>
+        <p class="pub-authors"><strong>Xiangyu Wen</strong>, Yujing Bian, Hengrui Gu, Kaixiong Zhou&dagger</p>
         <p class="pub-venue">KDD 2026 &middot; <a href="https://openreview.net/forum?id=bKr8uT3lbI&noteId=bKr8uT3lbI">paper</a> &middot; <a href="https://github.com/wenxy59/GALS-Fold">code</a></p>
         <details class="pub-toggle"><summary>Abstract</summary><p>RNA inverse folding designs sequences that fold into a target 3D backbone. We address the "Long RNA Dilemma": GNNs capture local geometry but miss long-range couplings, while global attention incurs O(N&sup2;) cost. GALS-Fold combines an SE(3)-equivariant short-range GNN with linear-time anchor attention and length-aware gating, achieving 52.2% recovery (SOTA) and 62.4% on long sequences (&gt;200 nt).</p></details>
       </article>
 
       <article class="pub">
         <h3 class="pub-title">Removal of Ocular and Myogenic Artifacts from EEG Signal Using a Deep-Learning Method</h3>
-        <p class="pub-authors">Qian Chen*, <strong>Xiangyu Wen*</strong>, Kangcheng Zou, Yichen Mao</p>
+        <p class="pub-authors">Qian Chen*&dagger, <strong>Xiangyu Wen*</strong>, Kangcheng Zou, Yichen Mao</p>
         <p class="pub-venue">Applied and Computational Engineering, 165, 86&ndash;92, 2025 &middot; <a href="https://ace.ewapub.com/article/view/24811">paper</a></p>
         <details class="pub-toggle"><summary>Abstract</summary><p>A CNN-BiGRU-Attention network for suppressing ocular and myogenic artifacts in EEG signals. CNN extracts spatial features, BiGRU models temporal dependencies, and attention adaptively localizes artifacts, outperforming conventional baselines across multiple metrics.</p></details>
       </article>
@@ -262,7 +264,7 @@
       <li>Released <a href="https://dogmabench.com/">DogmaBench</a>, a benchmark for AI agents across the Central Dogma. <time>12/2026</time></li>
       <li>ClaimPilot accepted by WSDM 2027. <time>11/2026</time></li>
       <li>Serving as a Program Committee Member for the AI4BioSig Workshop @ IEEE BIBM 2026. <time>10/2026</time></li>
-      <li>One paper accepted by KDD 2026. <time>05/2026</time></li>
+      <li>GALS-Fold accepted by KDD 2026. <time>05/2026</time></li>
       <li>Thrilled to receive the Graduate Merit Award from NC State University. <time>03/2026</time></li>
       <li>Joined <a href="https://www.beamlab.ai/">Shanghai AI Laboratory (AI4Science Center)</a> as a Research Intern. <time>11/2025</time></li>
       <li>Honored to be elected as President of IST (Information Science &amp; Technology Developing Center), SYSU. <time>09/2023</time></li>
